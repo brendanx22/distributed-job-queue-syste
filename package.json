@@ -1,0 +1,44 @@
+{
+  "name": "distributed-job-queue-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:producer": "node dist/src/producers/addJob.js",
+    "start:flow-producer": "node dist/src/producers/addFlow.js",
+    "start:scheduled-producer": "node dist/src/producers/addScheduledJob.js",
+    "start:worker": "node dist/src/workers/jobWorker.js",
+    "start:dashboard": "node dist/src/dashboard.js",
+    "start:api": "node dist/src/api/index.js",
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@bull-board/api": "^6.20.6",
+    "@bull-board/express": "^6.20.6",
+    "bullmq": "^5.71.1",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.1",
+    "ioredis": "^5.10.1",
+    "winston": "^3.19.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/ioredis": "^4.28.10",
+    "@types/node": "^25.5.0",
+    "@types/winston": "^2.4.4",
+    "@vitest/coverage-v8": "^4.1.1",
+    "testcontainers": "^11.13.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.1"
+  }
+}
